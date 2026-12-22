@@ -54,37 +54,20 @@ I enjoy building end-to-end products that solve real-world problems and scale re
 - **Resource Optimization:** Optimized context chunking and retrieval to run performantly alongside local LLMs (Ollama) targeted specifically at low-resource machines with offline capabilities.
 
 ### [🟡 Mom's Kitchen](https://moms-handmade.netlify.app/) *(MERN Stack)*
-*A production-ready, end-to-end full-stack e-commerce architecture.*
-- Engineered from scratch with a heavy emphasis on zero-latency UI interactions and responsive product workflows.
-- Designed secure backend operations covering cart management, reliable order processing, and dynamic database read/writes.
+*A full-stack e-commerce platform for homemade snacks, with customer checkout and administration workflows.*
+- Integrated Razorpay payments alongside Cash on Delivery.
+- Built customer and admin flows for ordering and order fulfillment using React, Express, and MongoDB.
+- [View source](https://github.com/amit2003-cse/moms-handmade)
 
-### [🏭 Smart Manufacturing System](https://github.com/amit2003-cse/smart-manufacturing-system) *(JavaScript, Python, AI)*
-*An intelligent manufacturing operations platform combining a full-stack dashboard with an AI-powered knowledge assistant.*
-- Built an operational dashboard for manufacturing workflows and an AI assistant grounded in domain knowledge.
-- Integrated a Python-based knowledge and retrieval layer with the main application for data-aware operational support.
-- Demonstrates practical AI integration in an industry-oriented, multi-component system.
+### [🏭 Smart Manufacturing System](https://github.com/amit2003-cse/smart-manufacturing-system) *(React, Python, FastAPI, RAG)*
+*A wire-manufacturing dashboard with an AI assistant for machine troubleshooting.*
+- Built dashboard workflows for reel tracking, quality control, and dispatch.
+- Added a FastAPI retrieval-augmented assistant grounded in plant standard operating procedures.
 
-### [🧩 FlexiWork](https://github.com/amit2003-cse/FlexiWork) *(Next.js, TypeScript)*
-*A flexible work and collaboration platform designed around modern team workflows.*
-- Developed a typed, component-driven frontend with reusable UI patterns and responsive product flows.
-- Structured the application for maintainable feature expansion and clear separation of responsibilities.
-- Demonstrates scalable Next.js conventions and disciplined TypeScript implementation.
-
-### [🧵 SilkMode Fashion](https://github.com/amit2003-cse/silk_mode_fashion) *(Next.js, TypeScript)*
-*A premium fashion and handcrafted textile commerce experience.*
-- Built a polished, brand-focused storefront with responsive catalogs and conversion-oriented product presentation.
-- Designed structured product and category flows for clear browsing across collections.
-- Demonstrates modern Next.js, responsive UI engineering, and production-oriented content organization.
-
-### [🏠 PG Management Web App](https://github.com/amit2003-cse/pg_management_webAPP) *(React, Node.js)*
-*A centralized property-management platform for PG operations, residents, inventory, and payments.*
-- Implemented core workflows for room and tenant management with operational data organization.
-- Built structured views for billing, inventory, and property administration to reduce manual tracking.
-- Demonstrates database-backed CRUD systems, modular feature design, and real-world business process modeling.
-
-### [💡 Personal Portfolio](https://amit-next-portfolio.vercel.app/) *(Next.js, Tailwind CSS)*
-*A sleek, edge-optimized application showcasing my professional engineering case studies.*
-- Implemented a floating quick-navigation system, hardware-accelerated theme toggling, and clean grid layouts utilizing modern React patterns and custom SVGs (Lucide-React).
+### [🧩 FlexiWork](https://github.com/amit2003-cse/FlexiWork) *(Next.js 16, MongoDB, Mongoose)*
+*A gig portal connecting local job seekers with employers.*
+- Supports job-seeker and job-poster roles in one account.
+- Uses MongoDB, Google OAuth, and Zod validation for account and application workflows.
 
 ---
 
