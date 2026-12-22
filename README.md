@@ -1,16 +1,19 @@
-<h1 align="center">I turn ideas into scalable full-stack products 🚀</h1>
+<h1 align="center">I turn ideas into scalable full-stack &amp; AI products 🚀</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Full+Stack+Developer;DSA+Problem+Solver;System+Design+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Software+Engineer;RAG+%26+Applied+AI+Builder;DSA+%26+System+Design+Learner" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <b>I design scalable AI + Full Stack systems with real-world constraints in mind.</b>
+  <b>Building high-throughput web apps, enterprise AI assistants, and real-world systems with measurable performance gains.</b>
 </p>
 
 <div align="center">
   <a href="https://linkedin.com/in/amit-cse" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/amit2003-cse" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:amit4321sg@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -18,56 +21,70 @@
   <a href="https://amit-next-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://leetcode.com/u/amit4321sg/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Bundle%20Reduction-74%25%20(7.45MB%20%E2%86%92%201.93MB)-00C853?style=flat-square" alt="Bundle Reduction" />
+  <img src="https://img.shields.io/badge/Mobile%20Load%20Time-83%25%20Faster%20(1.27s)-00B0FF?style=flat-square" alt="Load Time" />
+  <img src="https://img.shields.io/badge/B.Tech%20CGPA-8.02%20(CSE%20%E2%80%94%20Data%20Science)-7C4DFF?style=flat-square" alt="CGPA" />
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I enjoy building end-to-end products that solve real-world problems and scale reliably in production. My focus lies at the intersection of robust backend architectures, dynamic frontends, and applied AI.
+Full-stack Software Engineer focused on React.js, Next.js, Node.js, and Python — shipping production interfaces, RAG pipelines, and conversational analytics for warehouse, manufacturing, and SaaS workflows.
 
-- 🔭 **Currently Building:** High-performance Full-Stack apps & RAG-based systems
-- 🌱 **Deep Diving Into:** Advanced System Design, Microservices, and Docker
-- 💡 **Engineering Philosophy:** Clean architecture, type safety, and performance-driven development
-- ⚡ **Superpower:** Breaking down complex systems into simple, scalable mental models
+- 💼 **Currently:** Frontend Developer at **Quantum IT Solution** (Apr 2026 – Present)
+- 🔭 **Building:** Multilingual enterprise AI assistants, RAG systems, and low-latency web apps
+- 🌱 **Exploring:** Distributed systems, microservices, Dockerized deployments, and automated testing
+- 🎓 **Education:** B.Tech in CSE (Data Science), Gulzar Group of Institutions (IKGPTU) • C++ Certified (EICT Academy, IIT Kanpur)
+
+---
+
+## 💼 Experience
+
+### **Quantum IT Solution** — *Frontend Developer* (`Apr 2026 – Present`)
+- Built **Quantum AI**, a multilingual assistant (React.js, Python, FastAPI, Groq LLMs) supporting natural language queries over authenticated `.NET` REST APIs in English, Hinglish, and Gujarati.
+- Engineered conversational analytics with dynamic charts, KPI cards, period comparisons, deterministic date resolution, Pydantic structured outputs, and Excel exports.
+- Added **15 automated backend tests** covering reporting, API integration, and language handling.
+- Cut homepage data transfer by **74%** (`7.45 MB → 1.93 MB`) via route-based code splitting, icon tree-shaking, and video compression; reduced simulated mobile load time by **83%** (`7.49 s → 1.27 s`).
+- Delivered WMS, VMS, and e-commerce UIs with RBAC workflows, DevExtreme data grids, Excel exports, and barcode printing.
+
+### **ANSH InfoTech** — *Full Stack Intern* (`Jan 2026 – Mar 2026`, Ludhiana)
+- Developed full-stack modules on the MERN stack following MVC architecture.
+- Designed REST APIs and implemented JWT-based authentication.
 
 ---
 
 ## 🚀 Featured Engineering Projects
 
 ### [🧠 ReviseFlow: Algorithmic Spaced Repetition Engine](https://github.com/amit2003-cse/Revision) *(Next.js 15, React 19, MongoDB, Prisma)*
-*A guilt-free Spaced Repetition architecture and Deep Work environment designed to conquer the Ebbinghaus Forgetting Curve.*
-- **Algorithmic Scheduling Engine:** Architected a background engine that dynamically calculates optimal neurological retrieval intervals (Fibonacci-like scale) for long-term memory retention.
-- **Zero-Guilt UX Flow:** Abstracted absolute scheduling complexity; engineered a system that safely queues overdue topics into a chronological "Today's Revision" list rather than breaking user streaks, minimizing cognitive friction.
-- **Deep-Work Integration:** Engineered a native Pomodoro timer utilizing the Web Audio API with strict focus/break loops and rotating philosophical grounding to prevent doom-scrolling.
-- **Secure Architecture:** Implemented Role-Based Access Control (RBAC) via Google OAuth & NextAuth, protecting a concealed admin analytical dashboard. Built utilizing Next.js Server Actions & API Routes natively executing in Node.
+- Fibonacci-inspired scheduling engine that queues overdue topics into a zero-guilt "Today's Revision" flow.
+- Native Web Audio Pomodoro timer and RBAC-protected analytics via NextAuth & Server Actions.
 
-### [📊 FinAssessPro: Advanced Borrower Risk Assessment System](https://github.com/amit2003-cse/FinAssessPro) *(React/Vite, Node.js, Express, MongoDB)*
-*A comprehensive financial assessment intelligence platform evaluating borrower eligibility and risk parameters.*
-- **Dynamic BI Score Engine:** Engineered an intelligent scoring algorithm evaluating multi-dimensional risk parameters (Age, Income, CIBIL, Bounce rates, Net Worth) to categorize applicants into actionable Risk Bands (0-100 scale).
-- **Secure Backend Design:** Hardened the API architecture with Express Rate Limiter, Mongo Sanitize, and XSS Clean middlewares to mitigate DDoS and injection vulnerabilities.
-- **Automated Workflows:** Integrated Resend API for real-time asynchronous evaluation reports upon multi-step form completion. Managed modular frontend state using Zustand and enforced robust schema validation via Zod.
+### [📊 FinAssessPro: Borrower Risk Assessment System](https://github.com/amit2003-cse/FinAssessPro) *(React, Vite, Node.js, Express, MongoDB)*
+- Multi-factor BI scoring engine (`0–100` risk bands) with Zustand state management and Zod validation.
+- Hardened APIs using rate limiting, sanitization, XSS protection, and asynchronous Resend report delivery.
 
-### [🤖 AI Teaching Assistant: RAG-Based Tutor](https://github.com/amit2003-cse/ai-virtual-teaching-assistant) *(Python, Local LLMs, Qdrant)*
-*An intelligent context-aware tutoring platform tailored for efficient student workflows.*
-- **RAG Architecture:** Designed a Retrieval-Augmented Generation pipeline leveraging a customized knowledge base with **Qdrant Vector Database**.
-- **Resource Optimization:** Optimized context chunking and retrieval to run performantly alongside local LLMs (Ollama) targeted specifically at low-resource machines with offline capabilities.
+### [🌐 AI-Powered Developer Portfolio](https://amit-next-portfolio.vercel.app/) *(Next.js App Router, TypeScript, Tailwind CSS, Groq, Gemini)*
+- Combines SSR/SSG with semantic search (Gemini embeddings + cosine similarity).
+- Streams Llama 3.3 responses over Next.js API routes using Server-Sent Events (SSE).
 
-### [🟡 Mom's Kitchen](https://moms-handmade.netlify.app/) *(MERN Stack)*
-*A full-stack e-commerce platform for homemade snacks, with customer checkout and administration workflows.*
-- Integrated Razorpay payments alongside Cash on Delivery.
-- Built customer and admin flows for ordering and order fulfillment using React, Express, and MongoDB.
-- [View source](https://github.com/amit2003-cse/moms-handmade)
+### [🤖 AI Teaching Assistant: RAG Tutor](https://github.com/amit2003-cse/ai-virtual-teaching-assistant) *(Python, Ollama, Qdrant)*
+- Context-aware tutoring pipeline backed by Qdrant vector search and chunking tuned for local, low-resource hardware.
 
-### [🏭 Smart Manufacturing System](https://github.com/amit2003-cse/smart-manufacturing-system) *(React, Python, FastAPI, RAG)*
-*A wire-manufacturing dashboard with an AI assistant for machine troubleshooting.*
-- Built dashboard workflows for reel tracking, quality control, and dispatch.
-- Added a FastAPI retrieval-augmented assistant grounded in plant standard operating procedures.
+### [🏭 AI-Powered Manufacturing Execution System (MES)](https://github.com/amit2003-cse/smart-manufacturing-system) *(React, DevExtreme, Firebase, FastAPI, FAISS, Llama 3)*
+- Shop-floor tracking, barcode validation, thermal label printing, and a RAG troubleshooting assistant grounded in SOPs.
 
-### [🧩 FlexiWork](https://github.com/amit2003-cse/FlexiWork) *(Next.js 16, MongoDB, Mongoose)*
-*A gig portal connecting local job seekers with employers.*
-- Supports job-seeker and job-poster roles in one account.
-- Uses MongoDB, Google OAuth, and Zod validation for account and application workflows.
+### [🟡 Mom's Kitchen](https://moms-handmade.netlify.app/) & [🧩 FlexiWork](https://github.com/amit2003-cse/FlexiWork) *(MERN / Next.js 16)*
+- **Mom's Kitchen:** E-commerce checkout with Razorpay + COD and admin fulfillment ([source](https://github.com/amit2003-cse/moms-handmade)).
+- **FlexiWork:** Dual-role gig portal with MongoDB, Google OAuth, and Zod validation.
 
 ---
 
@@ -75,33 +92,34 @@ I enjoy building end-to-end products that solve real-world problems and scale re
 
 <div align="center">
 
-| **Domain** | **Technologies** |
+| Domain | Stack |
 | :--- | :--- |
-| **Frontend Architecture** | React.js • Next.js (App Router, Turbopack) • Tailwind CSS v4 • Vite |
-| **Backend Engineering** | Node.js • Express.js • Next.js Server Actions • REST APIs |
-| **Databases & ORM** | MongoDB • Prisma ORM • Mongoose |
-| **Languages** | C++ • TypeScript • JavaScript |
-| **AI & Vector Stack** | Ollama (Local LLMs) • Qdrant (Vector DB) • RAG Pipelines |
-| **Infrastructure & Tools** | Docker • Git/GitHub • Postman • NextAuth (OAuth 2.0) • Zustand • Zod |
+| **Languages** | JavaScript (ES6+), TypeScript, Python, C++, C |
+| **Frontend** | React.js, Next.js (App Router, Turbopack), Redux, Zustand, Tailwind CSS, SCSS, DevExtreme, Vite |
+| **Backend & APIs** | Node.js, Express.js, FastAPI, Pydantic, Server Actions, REST APIs, JWT, NextAuth |
+| **Databases & ORM** | MongoDB, Prisma, Mongoose, Firebase, Firestore, Qdrant |
+| **AI & RAG** | RAG Pipelines, Vector Search, Embeddings, FAISS, Groq, Gemini, Llama 3, Ollama |
+| **Testing & DevOps** | Jest, React Testing Library, Python `unittest`, Docker, Git/GitHub, Postman |
 
 </div>
 
 ---
 
-## 📊 Problem Solving & Algorithms
+## 📊 GitHub & Problem Solving
 
 <p align="center">
-  Consistently solving Data Structures and Algorithms problems to strengthen algorithmic reasoning and logic.
-</p>
-
-<div align="center">
   <a href="https://leetcode.com/u/amit4321sg/">
     <img src="https://leetcard.jacoblin.cool/amit4321sg?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
   </a>
-</div>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=amit2003-cse&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit2003-cse&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
 
 ---
 
 <p align="center">
-  <b>If you're building scalable products or tackling challenging engineering problems — <a href="mailto:amit4321sg@gmail.com">let's collaborate 🚀</a></b>
+  <b>Open to Full-Stack, Frontend, and Applied AI roles — <a href="mailto:amit4321sg@gmail.com">let's build something solid 🚀</a></b>
 </p>
